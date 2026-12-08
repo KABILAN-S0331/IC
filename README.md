@@ -177,6 +177,8 @@ export default App;
 ```
 
 ## OUTPUT
+![Uploading image.png…]()
+
 <video controls src="20261208-0810-04.5850489.mp4" title="Title"></video>
 
 ## RESULT
