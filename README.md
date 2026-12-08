@@ -177,7 +177,8 @@ export default App;
 ```
 
 ## OUTPUT
-![Uploading image.png…]()
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/ad615a5b-3c57-4982-a8de-8aa89e064db5" />
+
 
 <video controls src="20261208-0810-04.5850489.mp4" title="Title"></video>
 
